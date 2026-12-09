@@ -2,7 +2,7 @@
 
 <div align='center'>
   <a href='https://github.com/weltraa/jinn'>
-    <img src='jinn@weltraa/icon.png' alt='Jinn logo' width='128' height='128'>
+    <img src='jinn@weltraa/icon.png' alt='Jinn logo' width='256' height='256'>
   </a>
 
   <h3>Jinn</h3>
